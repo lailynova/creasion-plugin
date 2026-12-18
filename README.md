@@ -88,3 +88,5 @@ ffmpeg -i input.mov -c:v libx264 -crf 23 -preset medium -c:a aac -b:a 128k -movf
 ## License
 
 [MIT](LICENSE)
+
+Privacy policy: https://creasionapp.com/privacy
