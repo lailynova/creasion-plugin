@@ -1,0 +1,13 @@
+{
+  "name": "creasion",
+  "version": "1.0.0",
+  "description": "Upload videos and images, then schedule and publish posts across YouTube, Instagram, TikTok, X, Threads and more through Creasion.",
+  "author": {
+    "name": "Creasion",
+    "url": "https://creasionapp.com"
+  },
+  "homepage": "https://creasionapp.com",
+  "repository": "https://github.com/lailynova/creasion-plugin",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "publishing", "mcp", "video", "creasion"]
+}

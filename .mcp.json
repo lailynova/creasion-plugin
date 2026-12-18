@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "creasion": {
+      "type": "http",
+      "url": "https://creasionapp.com/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CREASION_API_KEY}"
+      }
+    }
+  }
+}

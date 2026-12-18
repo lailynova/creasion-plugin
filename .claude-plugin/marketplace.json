@@ -1,0 +1,21 @@
+{
+  "name": "creasion",
+  "owner": {
+    "name": "Creasion",
+    "url": "https://creasionapp.com"
+  },
+  "metadata": {
+    "description": "Official marketplace for the Creasion Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "creasion",
+      "source": "./",
+      "description": "Upload media, then schedule and publish social posts through Creasion.",
+      "version": "1.0.0",
+      "homepage": "https://creasionapp.com",
+      "license": "MIT",
+      "keywords": ["social-media", "scheduling", "publishing", "mcp", "video"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Secrets: never commit an API key
+.env
+.env.*
+*.key
+*.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Upload scratch files
+*.tmp
+*.part
